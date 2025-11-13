@@ -1,0 +1,32 @@
+export const employees = [
+  {
+    id: 1,
+    name: "Alice Johnson",
+    title: "Software Engineer",
+    salary: 120000,
+    email: "alice@hrapp.com",
+    department: "Technology",
+    animal: "dog",
+    skills: ["React", "Node.js", "TailwindCSS"],
+  },
+  {
+    id: 2,
+    name: "Bob Smith",
+    title: "Product Manager",
+    salary: 135000,
+    email: "bob@hrapp.com",
+    department: "Product",
+    animal: "cat",
+    skills: ["UX", "Agile", "Leadership"],
+  },
+  {
+    id: 3,
+    name: "Charlie Brown",
+    title: "HR Specialist",
+    salary: 95000,
+    email: "charlie@hrapp.com",
+    department: "Human Resources",
+    animal: "fox",
+    skills: ["Recruiting", "Onboarding", "Training"],
+  },
+];
